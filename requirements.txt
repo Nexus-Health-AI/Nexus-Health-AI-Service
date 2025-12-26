@@ -1,0 +1,10 @@
+fastapi==0.115.0
+uvicorn==0.30.6
+python-multipart==0.0.9
+requests==2.32.3
+pypdf==4.2.0
+pillow==10.4.0
+numpy==2.1.1
+torchxrayvision==1.2.1
+torch==2.6.0
+torchvision==0.21.0
